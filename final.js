@@ -1,8 +1,19 @@
 const express = require('express');
-
+const supabaseClient = require('@supabase/supabase-js');
+const bodyParser = require('body-parser');
 const app = express();
 
+
+// Initialize Supabase Client
+const supabaseUrl = 'https://eoiqxnpuaodpzwgucmwr.supabase.co';
+const supabaseKey = 'sb_publishable_yAgBwEda9bdC6mEWfdEMxA_IrAMrEZ2';
+const supabase = supabaseClient.createClient(supabaseUrl, supabaseKey);
+
+
+
 const port = 3000;
+
+app.use(bodyParser.json());
 
 app.use(express.static(__dirname + '/public'));
 
