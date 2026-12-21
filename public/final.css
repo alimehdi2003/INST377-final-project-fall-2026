@@ -1,0 +1,36 @@
+#home-page{
+    background-color: lightblue;
+}
+
+
+#main-nav{
+    text-align:center;
+    background-color: lightgreen;
+    border-style: solid;
+}
+
+#main-nav li {
+    display: inline-block;
+    position: relative;
+    padding:10px;
+}
+
+#main-nav li:hover {
+    background-color: white;
+
+}
+
+
+.swiper {
+    width: 80%;
+    height: 300px;
+    margin: auto;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
+    font-size: 30px;
+}
