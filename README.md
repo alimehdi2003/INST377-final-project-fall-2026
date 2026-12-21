@@ -4,7 +4,7 @@ Abbas Mehdi's INST 377 Final Project Repository: Understanding AI Screening
 
 # Understanding the Job Market
 
-This project was meant to examine slightly  what aspects of a candidate’s application from their resume are likely leading their application to be filtered out by a company’s AI system. Since automated AI screening is 
+This project was meant to examine slightly  what aspects of a candidate’s application from their resume are likely leading their application to be filtered out by a company’s AI system. Since automated AI screening is a very unpredictable process. 
 
 ## Project Description
 Describe what your application does, what problem it addresses, and its main features.
