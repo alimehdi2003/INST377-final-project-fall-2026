@@ -3,12 +3,13 @@ Abbas Mehdi
 
 ## Installation
 Explain how to download the repository and install dependencies.
+Download the repo files. 
 
 ## Running the Application
 Run locally through the public git repo. 
 
 ## Tests
-
+Failed to reach deployment. 
 
 ## API Endpoints
 Document all your GET and POST endpoints and explain what each one does.
